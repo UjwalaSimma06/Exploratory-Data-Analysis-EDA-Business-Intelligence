@@ -1,0 +1,6 @@
+age_segment,total_orders,total_spent,avg_spent_per_order,total_units
+Millennial,10,362000,36200.0,14
+Gen X,4,153000,38250.0,4
+Gen Z,2,65000,32500.0,3
+Baby Boomer,1,55000,55000.0,1
+Minor,1,25000,25000.0,1

@@ -1,0 +1,11 @@
+product,category,units_sold,revenue,avg_price,cities_reached
+Laptop,Electronics,2,150000,75000.0,1
+Television,Electronics,2,110000,55000.0,2
+Refrigerator,Appliances,2,90000,45000.0,2
+Phone,Electronics,3,75000,25000.0,2
+Tablet,Electronics,2,70000,35000.0,2
+Washing Machine,Appliances,2,64000,32000.0,2
+Smartwatch,Electronics,3,45000,15000.0,2
+AC,Appliances,1,38000,38000.0,1
+Headphones,Electronics,5,10000,2000.0,2
+Microwave,Appliances,1,8000,8000.0,1

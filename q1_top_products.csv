@@ -1,0 +1,6 @@
+product,total_orders,total_units_sold,total_revenue,avg_order_value
+Phone,3,4,10074999,3358333.0
+Laptop,3,4,300000,100000.0
+Television,2,2,110000,55000.0
+Refrigerator,2,2,90000,45000.0
+Tablet,2,2,70000,35000.0
